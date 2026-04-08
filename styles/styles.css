@@ -1,8 +1,29 @@
 body{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "header header header"
+                         "parrafo gato lista"
+                         "footer footer footer";
+    
     height: 100%;
     width: 100%;
-    background-image: url(https://images.pexels.com/photos/7516818/pexels-photo-7516818.jpeg);
+    background-color: lavender;
     background-size: cover;
+}
+.header{
+    grid-area: header;
+}
+.parrafo{
+    grid-area: parrafo;
+}
+.gato{
+    grid-area: gato;
+}
+.lista{
+    grid-area: lista;
+}
+.footer{
+    grid-area: footer;
 }
 h1{
    color: black;
