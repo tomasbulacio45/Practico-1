@@ -1,30 +1,8 @@
 body{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    grid-template-areas: "header header header"
-                         "parrafo gato lista"
-                         "footer footer footer";
-    
-    height: 100%;
-    width: 100%;
     background-color: lavender;
     background-size: cover;
 }
-.header{
-    grid-area: header;
-}
-.parrafo{
-    grid-area: parrafo;
-}
-.gato{
-    grid-area: gato;
-}
-.lista{
-    grid-area: lista;
-}
-.footer{
-    grid-area: footer;
-}
+
 h1{
    color: black;
    border: 5px solid black;
@@ -34,16 +12,19 @@ h1{
    font-family: 'Times New Roman', Times, serif;
    
 }
+
 h2{
     font-size: 50px;
     color:purple;
     text-decoration: underline;
     text-align: center;
 }
+
 h3{
     font-size: 40px;
     color: darkblue;
 }
+
 button{
     font-size: 30px;
     background-color: fuchsia;
